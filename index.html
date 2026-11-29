@@ -739,7 +739,9 @@
     /* ── Mobile ── */
     @media (max-width: 768px) {
       nav { padding: 0 20px; }
-      .hero-inner { grid-template-columns: 1fr; }
+      .hero-inner { grid-template-columns: minmax(0, 1fr); }
+      .hero-headline { font-size: clamp(1.9rem, 10vw, 2.8rem); }
+      .ci-value a { overflow-wrap: anywhere; }
       .hero-text { padding: 60px 24px 44px; }
       .hero-photo { height: 320px; }
       .hero-photo img { object-position: 35% top; }
@@ -754,7 +756,7 @@
       .equip-system-note { flex-direction: column; }
       .strip img { height: 260px; }
       .strip-caption { left: 24px; }
-      .contact { padding: 60px 24px; grid-template-columns: 1fr; gap: 40px; }
+      .contact { padding: 60px 24px; grid-template-columns: minmax(0, 1fr); gap: 40px; }
       footer { flex-direction: column; gap: 8px; text-align: center; padding: 20px 24px; }
     }
   </style>
